@@ -1,0 +1,19 @@
+{
+	"zero_config.title.default": "Config",
+	"zero_config.save": "Save & Quit",
+	"zero_config.search": "Search...",
+	"zero_config.reset": "Reset",
+	"zero_config.reset.tooltip": "Reset to default",
+	"zero_config.value.yes": "Yes",
+	"zero_config.value.no": "No",
+	"zero_config.requires_restart": "Requires a restart",
+	"zero_config.error.invalid_value": "Invalid value: %s",
+	"zero_config.error.too_small": "Must be at least %s",
+	"zero_config.error.too_large": "Must be at most %s",
+	"zero_config.discard.title": "Discard changes?",
+	"zero_config.discard.message": "You have unsaved changes.",
+	"zero_config.discard.yes": "Discard",
+	"zero_config.discard.no": "Keep editing",
+	"zero_config.restart.title": "Restart required",
+	"zero_config.restart.message": "Some of the changed options take effect after restarting the game."
+}

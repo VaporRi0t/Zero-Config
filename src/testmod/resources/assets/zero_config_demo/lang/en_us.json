@@ -1,0 +1,5 @@
+{
+	"config.zero_config_demo.title": "Zero Config Demo",
+	"config.zero_config_demo.option.maxCount.tooltip": "How many things at most (1-64).",
+	"config.zero_config_demo.enum.mode.balanced": "Balanced (default)"
+}

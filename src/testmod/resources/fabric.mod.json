@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "zero_config_demo",
+	"version": "1.0.0",
+	"name": "Zero Config Demo",
+	"description": "Development-only demo screens for Zero Config. Not shipped in the mod jar.",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.riotzero.zero_config.demo.DemoMod"
+		]
+	},
+	"depends": {
+		"zero_config": "*",
+		"fabric-api": "*"
+	}
+}
